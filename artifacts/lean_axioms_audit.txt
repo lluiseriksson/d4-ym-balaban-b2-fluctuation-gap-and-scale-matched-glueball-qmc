@@ -1,0 +1,28 @@
+'D4BalabanB2AndPerfectRG.thm01_d4_complex_zigzags_and_b2_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm02_global_coset_floors_complementarity_and_wf4_orbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm03_exact_face_and_vertex_spectra_and_z4_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm04_exact_laurent_gauge_covariance_and_q0_partial_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm05_exact_p0_optical_decoupling_and_quadratic_balaban_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm06_exact_z4_cubic_comparison_and_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm07_rigorous_two_zone_global_balaban_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm08_exact_b2_rg_effective_action_and_perfect_alpha_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm09_exact_3d_spatial_fcc_glueball_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4BalabanB2AndPerfectRG.thm10_master_cycle13_all_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
